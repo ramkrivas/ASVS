@@ -2,6 +2,10 @@
 
 """ Quick and Dirty Roberto Martelloni's script to generate a CSV """
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import re
 import os
 
